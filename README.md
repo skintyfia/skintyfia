@@ -17,7 +17,7 @@
 </p>
 
  
- ![](https://komarev.com/ghpvc/?username=skintyfia&color=000000&style=plastic&label=　　　　fias　　　　)
+ ![](https://komarev.com/ghpvc/?username=skintyfia&color=000000&style=for-the-badge&label=　　　　fias　　　　)
 
 <div align="left">
 <img src="https://i.pinimg.com/1200x/fa/0a/04/fa0a040588a1bbed966d7eda4f6ccdd6.jpg" width="12%" />
