@@ -4,7 +4,7 @@
 <img src="https://64.media.tumblr.com/ef53d5b45f566d1ae98ea7be7acc5ec2/4f1b7c5cdfbe78e8-4a/s1280x1920/211573670b3f3f5a86900ac98000051b919978f3.gifv" width="50%" />
 
 <div align="center">
-<img src="https://cdn.discordapp.com/attachments/797529937660870687/1576300520811794683/UbM8AAAAAAElFTkSuQmCC.png?ex=6b0c6bc2&is=6b0b1a42&hm=51118fa2cff4398e2127ddef8dc56f3e4e12a9f994deca1cc1b349e37deb556f&" width="45%" />
+<img src="https://cdn.discordapp.com/attachments/797529937660870687/1576300520811794683/UbM8AAAAAAElFTkSuQmCC.png?ex=6b0f0ec2&is=6b0dbd42&hm=38ff7b2c0f0d15a78fd67170f992c67637c8b3e28210cfb51e52bc419880551c&" " width="45%" />
  <br> <sub> fdc : 2026.10.31
 
 <div align="center">
